@@ -1,0 +1,16 @@
+{
+  "name": "Tend",
+  "short_name": "Tend",
+  "description": "A calm, free, offline-first human alignment companion. Humans always stay in control and live by their own values.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#2f5d50",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='48' fill='%232f5d50'/%3E%3Cpath d='M96 40c-24 22-36 48-36 72a36 36 0 0 0 72 0c0-24-12-50-36-72z' fill='%23f7f4ee'/%3E%3Cpath d='M96 72v78' stroke='%232f5d50' stroke-width='9' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

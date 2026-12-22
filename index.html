@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tend: A calm, free, offline-first human alignment companion. Humans always stay in control, and humans always live by their own values.">
+  <meta name="theme-color" content="#f7f4ee">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self';">
+  <title>Tend</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232f5d50'/%3E%3Cpath d='M32 14c-8 7-12 16-12 24a12 12 0 0 0 24 0c0-8-4-17-12-24z' fill='%23f7f4ee'/%3E%3Cpath d='M32 24v26' stroke='%232f5d50' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToMain">Skip to main content</a>
+
+  <header class="top-bar" role="banner">
+    <div class="top-bar-left">
+      <button type="button" class="brand-btn" id="btn-home" aria-label="Tend Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+            <rect width="32" height="32" rx="9" fill="#2f5d50"/>
+            <path d="M16 7c-4 3.5-6 8-6 12a6 6 0 0 0 12 0c0-4-2-8.5-6-12z" fill="#f7f4ee"/>
+            <path d="M16 12v13" stroke="#2f5d50" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name" id="brand-title">Tend</span>
+      </button>
+      <span class="seal-pill" id="seal-status-pill" title="Core safety rules verified locally">
+        <span class="seal-dot" aria-hidden="true"></span>
+        <span id="seal-status-text" data-i18n="sealIntact">Seal intact</span>
+      </span>
+    </div>
+
+    <div class="top-bar-right">
+      <label class="sr-only" for="lang-select" data-i18n="languageLabel">Language</label>
+      <select id="lang-select" class="compact-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="simple">Simple Words + Icons</option>
+        <option value="es">Espanol</option>
+        <option value="fr">Francais</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Portugues</option>
+        <option value="ar">العربية (RTL)</option>
+        <option value="hi">हिन्दी</option>
+        <option value="sw">Kiswahili</option>
+        <option value="zh">中文</option>
+      </select>
+      <button type="button" class="ghost-btn" id="btn-voice-toggle" aria-pressed="false" data-i18n="listenBtn">Listen</button>
+      <button type="button" class="ghost-btn" id="btn-settings" data-i18n="settingsBtn">Settings</button>
+      <button type="button" class="lock-btn hidden" id="btn-quick-lock" data-i18n="lockSavedBtn">Lock (Saved)</button>
+    </div>
+  </header>
+
+  <div id="status-banner" class="status-banner hidden" role="status" aria-live="polite"></div>
+  <div id="caption-bar" class="caption-bar hidden" role="region" aria-live="polite" aria-label="Spoken voice captions"></div>
+
+  <main id="main-content" class="main-shell" role="main" tabindex="-1">
+    <!-- Dynamic views rendered cleanly by src/app.js -->
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p class="covenant-line" data-i18n="covenantShort">
+      Tend Covenant: Always free. Never tracks you. Never punishes. Never sells data. Humans always stay in control.
+    </p>
+    <div class="footer-links">
+      <button type="button" class="text-link" id="btn-footer-verify" data-i18n="verifyLink">How you know Tend is safe</button>
+      <span aria-hidden="true">&middot;</span>
+      <button type="button" class="text-link" id="btn-footer-guides" data-i18n="guidesLink">Guides &amp; Toolkits</button>
+      <span aria-hidden="true">&middot;</span>
+      <button type="button" class="text-link" id="btn-footer-support" data-i18n="supportLink">Practical Support &amp; Helplines</button>
+      <span aria-hidden="true">&middot;</span>
+      <button type="button" class="text-link" id="btn-footer-about" data-i18n="aboutLink">Covenant &amp; Open Stewardship</button>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
